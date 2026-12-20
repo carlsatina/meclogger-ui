@@ -27,7 +27,7 @@
     "jetifier": "^2.0.0",
     "mdi-vue": "^3.0.13",
     "sass": "^1.66.1",
-    "swiper": "^11.0.3",
+    "swiper": "^12.2.0",
     "vue": "^3.2.13",
     "vue-router": "^4.0.3",
     "vue3-google-login": "^2.0.23",
@@ -37,12 +37,13 @@
     "@types/node": "^22.9.0",
     "@vitejs/plugin-vue": "^5.1.4",
     "typescript": "^5.9.3",
-    "vite": "^5.4.10",
+    "vite": "^6.4.6",
     "vue-tsc": "^2.1.10"
   },
   "overrides": {
     "vuejs3-datepicker": {
       "vite-plugin-dts": "^4.5.4"
-    }
+    },
+    "lodash": "^4.18.1"
   }
 }
